@@ -2,85 +2,108 @@
 
 ### Software Engineer | Backend Developer
 
-I'm a Software Engineering Analyst at HCLTech, interested in building scalable backend applications, solving problems, and learning software engineering concepts.
+I'm a Software Engineering Analyst at HCLTech interested in building scalable backend applications, distributed systems, and AI-powered solutions.
 
-Currently focused on **Python, Java, Backend Development, and System Design**.
+Currently focused on **Java, Spring Boot, Python, Backend Engineering, and System Design**.
 
 ---
 
 ### 🚀 About Me
 
 - 💻 Working as a Software Engineering Analyst at HCLTech
-- 🐍 Building backend applications using Python and FastAPI
-- ☕ Learning Java and Spring Boot
-- 🏗️ Exploring System Design and Data Structures & Algorithms
-- 🤖 Interested in AI-powered applications and backend automation
-- 🎯 Continuously learning and building projects
+- ☕ Building backend applications using Java and Spring Boot
+- 🐍 Developing APIs and automation solutions using Python and FastAPI
+- 🏗️ Exploring Microservices, Distributed Systems, and System Design
+- 🤖 Interested in Generative AI and LLM-powered applications
+- 🎯 Continuously learning and building real-world projects
 
 ---
 
 ### 🛠️ Tech Stack
 
 **Languages**
-- Python
 - Java
+- Python
 - SQL
 
 **Backend Development**
-- FastAPI
 - Spring Boot
+- FastAPI
 - REST APIs
+- Hibernate / JPA
 - SQLAlchemy
-- Pydantic
 
-**Databases & Tools**
+**Databases & Messaging**
 - PostgreSQL
+- Apache Kafka
 - Redis
-- Git & GitHub
-- Docker
-- Linux
 
-**Currently Exploring**
+**AI & GenAI**
+- Ollama
+- Llama 3.2
 - LangGraph
 - Retrieval-Augmented Generation (RAG)
-- System Design
-- Microservices Architecture
+
+**Tools & Technologies**
+- Docker & Docker Compose
+- Git & GitHub
+- Maven
+- Linux
 
 ---
 
 ### 📌 Featured Projects
 
-**1. AI Log Analyzer**
-- Developed a log analysis application using Python and FastAPI.
+**1. GenAI Product Advisor**
+
+A retail backend built using microservices and event-driven architecture, with natural-language product recommendations.
+
+- Implemented separate Order, Inventory and Billing services.
+- Integrated Apache Kafka for asynchronous service communication.
+- Implemented optimistic locking for inventory updates.
+- Added duplicate message handling and invoice idempotency.
+- Integrated Ollama (Llama 3.2) for natural-language product recommendations.
+
+**Tech:** Java 17, Spring Boot 3, PostgreSQL, Kafka, Ollama, Docker Compose.
+
+**Status:** Work in progress.
+
+**2. AI Log Analyzer**
+
+A Python-based application for automated log analysis and AI-powered root cause identification.
+
 - Implemented rule-based log analysis and severity detection.
-- Integrated a local LLM using Ollama for AI-powered root cause analysis.
-- Tech: Python, FastAPI, SQLAlchemy, Ollama, Docker.
+- Integrated a local LLM using Ollama for root cause analysis.
+- Built REST APIs using FastAPI.
 
-**2. Task Manager API**
-- Developed a REST API for task management.
-- Implemented authentication and user-task relationships.
-- Tech: Python, FastAPI, SQLAlchemy, PostgreSQL.
+**Tech:** Python, FastAPI, SQLAlchemy, Ollama, Docker.
 
-**3. AI Customer Support Assistant**
-- Building an AI-powered customer support application.
-- Exploring RAG, intelligent retrieval, and conversational workflows.
-- Tech: Python, FastAPI, LangGraph, PostgreSQL, Redis.
+**3. Task Manager API**
+
+A backend application for task management with authentication and user-task relationships.
+
+- Developed REST APIs for task management.
+- Implemented authentication and database relationships.
+
+**Tech:** Python, FastAPI, SQLAlchemy, PostgreSQL.
 
 ---
 
 ### 📚 Currently Learning
 
 - Advanced Java & Spring Boot
-- Backend Engineering
+- Microservices Architecture
+- Distributed Systems
 - Data Structures & Algorithms
 - System Design
-- Software Architecture
+- Generative AI Applications
 
 ---
 
 ### 🤝 Connect With Me
 
-- LinkedIn: [Add your LinkedIn URL](https://www.linkedin.com/)
+- GitHub: [@karamjitsingh0607](https://github.com/karamjitsingh0607)
+- LinkedIn: [Connect with me](www.linkedin.com/in/karamjit-singh0607)
 
 ---
 
